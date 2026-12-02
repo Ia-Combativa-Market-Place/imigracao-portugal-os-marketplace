@@ -20,7 +20,7 @@ Marketplace oficial do **imigracao-portugal-os** v0.1.0 (IA Combativa).
 
 ## Instalação
 Settings → Plugins → + → cole:
-`https://github.com/sbroggioadv/imigracao-portugal-os-marketplace`
+`https://github.com/Ia-Combativa-Market-Place/imigracao-portugal-os-marketplace`
 
 Depois: `/start-imigracao-portugal` → `/imigracao-portugal`
 
